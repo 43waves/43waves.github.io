@@ -13,7 +13,7 @@ com.redwolf.tappyapp:
   feature_url: https://play-lh.googleusercontent.com/2qhMpivQeTwxq6c9p293Y06qSFZPCjfag0uC7fnBl5uYaDl2rbE7Egk-9ZHrkzF1CCYK69pwF0aaOikeqVg5Aw
   icon_url: https://play-lh.googleusercontent.com/jBz0uM3CRtmE-dL4LmVHgLPlRpYiB1zUSZfJWCTc0pwtCN8xnBiNXUSal_hDLBSuY_gdDxUOhrgiuqj1qjVFTw
 com.redwolf.note:
-  installs: 100+
+  installs: 500+
   released: '2026-02-25'
   description: Fast, private notes with pin, search and auto backup.
   feature_url: https://play-lh.googleusercontent.com/OkmCAyhJ0u1mqR6RB5i46jfw9OIzpGLZnO2rpa9bjf6wh3AEJEazviKM8LE2cIjp--UlFUdrgh2QIaatfc73Zw
@@ -74,3 +74,9 @@ com.redwolf.weshare:
   description: Find friends and family on a live map and see when everyone will arrive.
   feature_url: https://play-lh.googleusercontent.com/RsqsOSCnulI5VK_Izf4dPlijKkZFKNdfJTAo-YM2W4ALdCuXFGD0AXwgGB-rL8GRCg_TatIhVpqA1ZRuLCt8Rv4
   icon_url: https://play-lh.googleusercontent.com/FPHCFpJwrcDPObky05Jn943gBkO0uJTZRXYsgNN9GriuP5GDqz73AklPrXLH6hcM4DT5hVbkXt04zz6dEqKV
+com.redwolf.journal:
+  installs: 0+
+  released: '2026-12-01'
+  description: Your days, and how they felt. A mood journal with feelings, photos and habits.
+  feature_url: https://play-lh.googleusercontent.com/pcsb/AEecphYg-5oPLX5jI5zIAyz6S_LTFQ1HXusF7ZjvV-hVr2Y_xP9_-rFBHx99UxEo59d4EXAZS3JCE0-IIn0cTzAFT4128netVthj
+  icon_url: https://play-lh.googleusercontent.com/pcsb/AEecphYl9t29hxsuiUCmB7rsnDl7XgUbJqcWUyJh6iakgmxUHPakDd8IpChyvQ9xN1Itzm0NszQGQqMN1aWJAdnraLRRbS3uFPhe
