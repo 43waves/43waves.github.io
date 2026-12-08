@@ -22,3 +22,5 @@
   package: com.redwolf.bung
 - name: "Weshare"
   package: com.redwolf.weshare
+- name: "Journal"
+  package: com.redwolf.journal
