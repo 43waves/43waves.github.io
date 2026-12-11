@@ -24,3 +24,5 @@
   package: com.redwolf.weshare
 - name: "Journal"
   package: com.redwolf.journal
+- name: "Mockpin"
+  package: com.redwolf.mockpin
