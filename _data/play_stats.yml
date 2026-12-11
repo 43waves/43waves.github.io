@@ -35,7 +35,7 @@ com.redwolf.autosync:
   rating: 4.2
   installs: 100K+
   released: '2012-05-29'
-  description: Save battery by syncing only when charging, on Wi-Fi, or on a schedule you set.
+  description: Save battery. Stay synced. Sync only when charging, on Wi-Fi or on a schedule.
   feature_url: https://play-lh.googleusercontent.com/h7EeIvFKA64GRvq3j6aVdpFQ27BYlbwA2h8NuKnoVQHWg-lqIJ2h6wkgrSSEvgkDwrF4kcBznwIqqfHojOr1
   icon_url: https://play-lh.googleusercontent.com/rMCc_IcWwFrk9XINAIj4SvMWqorPCu36qXW8nsLTUiprAvj0WygvCGpqxOChLN9fWQetghqV2XuwTxuKTjXDoQ
 com.redwolf.qrcodescanner:
@@ -80,3 +80,9 @@ com.redwolf.journal:
   description: Your days, and how they felt. A mood journal with feelings, photos and habits.
   feature_url: https://play-lh.googleusercontent.com/pcsb/AEecphYg-5oPLX5jI5zIAyz6S_LTFQ1HXusF7ZjvV-hVr2Y_xP9_-rFBHx99UxEo59d4EXAZS3JCE0-IIn0cTzAFT4128netVthj
   icon_url: https://play-lh.googleusercontent.com/pcsb/AEecphYl9t29hxsuiUCmB7rsnDl7XgUbJqcWUyJh6iakgmxUHPakDd8IpChyvQ9xN1Itzm0NszQGQqMN1aWJAdnraLRRbS3uFPhe
+com.redwolf.mockpin:
+  installs: 0+
+  released: '2026-12-05'
+  description: Pick a place. Mock it. Set your phone's location for testing apps.
+  feature_url: https://play-lh.googleusercontent.com/pcsb/AEecphbMpcjNErMo8Z6BzakO3Cg7stJT8q2QsTgRZvuKvCLsy86k77s6J-7aDnqgc2--NjKqWwYn4-ZkrS_DZSKKtoyvrvoIjgs
+  icon_url: https://play-lh.googleusercontent.com/pcsb/AEecphYHfEr3dRo_D9ULeTMLFfvs5TPwRkNMAu_1FK6l3byhZyefnLAO1MG_ahLTNT3sehYllTvZ_vSf6jN6uStuQToEPnagVNA2
